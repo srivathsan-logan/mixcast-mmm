@@ -1,0 +1,8 @@
+{
+  "name": "Remix MixCast MMM Studio",
+  "description": "Full-stack Marketing Mix Modeling platform with Base OLS and Hierarchical Mixed-Effects models, channel contribution attribution, and constrained budget allocation optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
